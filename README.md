@@ -205,6 +205,9 @@ weighted avg    0.75    0.75      0.75    ~10537
 ### Confusion Matrix
 ![Confusion Matrix](screenshots/confusion_matrix.png)
 
+### ROC Curves
+![ROC Curves](screenshots/roc_curves.png)
+
 ### Sentiment by Class
 ![Sentiment by Class](screenshots/sentiment_by_class.png)
 
@@ -237,14 +240,17 @@ Mental-Health-Prediction/
 │   ├── class_distribution.png
 │   ├── model_comparison.png
 │   ├── confusion_matrix.png
+│   ├── roc_curves.png
 │   ├── sentiment_by_class.png
 │   ├── wordclouds.png
 │   └── learning_curve.png
 │
 ├── 📂 src/
-│   └── (helper modules – future use)
+│   ├── __init__.py                  # Package init
+│   └── preprocessing.py             # Reusable NLP preprocessing utilities
 │
 ├── app.py                           # Standalone Gradio web app
+├── generate_screenshots.py          # Script to regenerate all charts
 ├── requirements.txt                 # Python dependencies
 ├── .gitignore                       # Git ignore rules
 ├── LICENSE                          # MIT License
