@@ -20,6 +20,7 @@ from textblob import TextBlob
 import nltk
 from nltk.corpus import stopwords
 from nltk.stem import WordNetLemmatizer
+# pyrefly: ignore [missing-import]
 import gradio as gr
 
 # ── NLTK downloads ─────────────────────────────────────────────────────────────
