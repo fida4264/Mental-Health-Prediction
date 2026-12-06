@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+jinja2
+python-dotenv
+google-genai
+pydantic
+scikit-learn==1.6.1
+scipy
+pandas
+textblob
+nltk
