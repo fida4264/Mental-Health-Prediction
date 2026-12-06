@@ -2,7 +2,7 @@
 
 An end-to-end NLP and psycholinguistic research framework with an interactive web application for multi-class mental health discourse screening across 7 categories (`Normal`, `Depression`, `Suicidal`, `Anxiety`, `Bipolar`, `Stress`, `Personality Disorder`).
 
-- **Live Web Application:** https://mental-health-prediction.onrender.com *(replace with your exact Render URL)*
+- **Live Web Application:** https://mental-health-prediction-6csf.onrender.com/
 - **Previous Baseline (v1.0):** [View v1.0 Branch](https://github.com/fida4264/Mental-Health-Prediction/tree/v1.0)
 
 ## Key Upgrades in v2.0
